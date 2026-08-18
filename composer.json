@@ -1,0 +1,35 @@
+{
+    "name": "pagea-dev/quickstarter-sitepackage",
+    "type": "typo3-cms-extension",
+    "description": "This is a package for testing only via typo3quickstarter",
+    "homepage": "https://pagea.dev",
+    "license": ["GPL-2.0-or-later"],
+    "keywords": ["TYPO3 CMS"],
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Lukas Doerr",
+            "email": "office@pagea.dev",
+            "homepage": "https://pagea.dev"
+        }
+    ],
+    "require": {
+        "friendsoftypo3/content-blocks": "^2.4",
+        "typo3/cms-core": "^14.0",
+        "typo3/cms-rte-ckeditor": "^14.0",
+        "typo3/cms-fluid-styled-content": "^14.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PageaDev\\QuickstarterSitepackage\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "quickstarter_sitepackage",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

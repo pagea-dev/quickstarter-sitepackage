@@ -1,0 +1,5 @@
+name: pagea-dev/quickstarter-sitepackage
+label: 'Quickstarter Sitepackage'
+dependencies:
+  - typo3/fluid-styled-content
+  - typo3/fluid-styled-content-css

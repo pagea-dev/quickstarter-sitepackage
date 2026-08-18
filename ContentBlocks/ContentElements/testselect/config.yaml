@@ -1,0 +1,19 @@
+name: testy/testselect
+typeName: testy_testselect
+title: 'Test Select'
+description: 'Description for Content Element testy/testselect'
+fields:
+  -
+    identifier: testselect
+    type: Select
+    label: 'Test Selection'
+    description: 'This is a test select'
+    renderType: selectSingle
+    items:
+      -
+        label: 'Item 1'
+        value: value-1
+      -
+        label: 'Item 2'
+        value: value-2
+    maxitems: '2'
